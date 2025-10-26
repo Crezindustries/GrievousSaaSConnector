@@ -1,0 +1,6 @@
+{
+  "api_url": "http://localhost:8000",
+  "api_key": "demo-api-key-123",
+  "connector_id": "conn_demo_001",
+  "poll_interval_seconds": 30
+}
